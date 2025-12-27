@@ -1,0 +1,15 @@
+package com.foodapp.domain.model
+
+data class Recipe(
+    val id: String,
+    val title: String,
+    val prepTime: Int,
+    val ingredients: List<Ingredient>,
+    val instructions: List<String>
+)
+
+data class Ingredient(
+    val name: String,
+    val quantity: Double,
+    val unit: String
+)
