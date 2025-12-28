@@ -15,11 +15,13 @@ object NetworkModule {
 
     @Provides
     @Singleton
-    fun provideRecipeApi(): RecipeApi {
-        return Retrofit.Builder()
+    fun provideRecipeRepository(api: RecipeApi): RecipeRepository {
+        return RecipeRepository(api)
             .baseUrl("http://192.168.1.170:8080/api/v1/") // Use your NAS IP here
             .addConverterFactory(GsonConverterFactory.create())
             .build()
             .create(RecipeApi::class.java)
+
     }
+}
 }
