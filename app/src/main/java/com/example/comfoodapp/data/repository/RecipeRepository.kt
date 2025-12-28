@@ -1,8 +1,8 @@
-package data.repository
+package com.example.comfoodapp.data.repository
 
 import com.example.comfoodapp.common.Resource
-import data.remote.RecipeApi
-import domain.model.Recipe
+import com.example.comfoodapp.data.remote.RecipeApi
+import com.example.comfoodapp.model.Recipe
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
 import retrofit2.HttpException

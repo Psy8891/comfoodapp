@@ -1,4 +1,4 @@
-package domain.model
+package com.example.comfoodapp.domain.domain.domain
 
 data class Recipe(
     val id: String,

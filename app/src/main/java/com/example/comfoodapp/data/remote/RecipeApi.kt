@@ -1,6 +1,6 @@
-package data.remote
+package com.example.comfoodapp.data.remote
 
-import domain.model.Recipe
+import com.example.comfoodapp.model.Recipe
 import retrofit2.http.GET
 import retrofit2.http.Path
 

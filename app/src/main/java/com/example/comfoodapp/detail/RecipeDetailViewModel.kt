@@ -1,13 +1,13 @@
-package presentation.detail
+package com.example.comfoodapp.detail
 
 import androidx.compose.runtime.State
 import androidx.compose.runtime.mutableStateOf
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.comfoodapp.common.Resource
-import data.repository.RecipeRepository
-import domain.model.Recipe
-import domain.model.Ingredient
+import com.example.comfoodapp.data.repository.RecipeRepository
+import com.example.comfoodapp.model.Recipe
+import com.example.comfoodapp.model.Ingredient
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.launchIn
 import kotlinx.coroutines.flow.onEach
